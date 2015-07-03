@@ -64,3 +64,40 @@ https://ldapadmin.demo.openconext.org/
  - DN login: cn=admin,dc=surfconext,dc=nl
  - Password: c0n3xt
  - Click Authenticate
+
+# Validating SAML2 metadata
+
+SAML2 metadata can be verified using the xmllint command line tool.  In order to use it, you need the relevant XML schema definitions.  
+
+Create the directory `/opt/xml`
+
+Download the following files: 
+```
+wget http://docs.oasis-open.org/security/saml/v2.0/saml-schema-metadata-2.0.xsd
+wget http://docs.oasis-open.org/security/saml/v2.0/saml-schema-assertion-2.0.xsd
+wget http://www.w3.org/TR/2002/REC-xmldsig-core-20020212/xmldsig-core-schema.xsd
+wget http://www.w3.org/TR/2002/REC-xmlenc-core-20021210/xenc-schema.xsd
+wget http://www.w3.org/2001/xml.xsd
+```
+
+Create an XML catalog file: 
+
+```
+xmlcatalog --create > catalog
+xmlcatalog --noout --add uri http://docs.oasis-open.org/security/saml/v2.0/saml-schema-metadata-2.0.xsd file:///opt/xml/saml-schema-metadata-2.0.xsd catalog
+xmlcatalog --noout --add uri http://docs.oasis-open.org/security/saml/v2.0/saml-schema-assertion-2.0.xsd file:///opt/xml/saml-schema-assertion-2.0.xsd catalog
+xmlcatalog --noout --add uri http://www.w3.org/TR/2002/REC-xmldsig-core-20020212/xmldsig-core-schema.xsd file:///opt/xml/xmldsig-core-schema.xsd catalog
+xmlcatalog --noout --add uri http://www.w3.org/TR/2002/REC-xmlenc-core-20021210/xenc-schema.xsd file:///opt/xml/xenc-schema.xsd catalog
+xmlcatalog --noout --add uri http://www.w3.org/2001/xml.xsd file:///opt/xml/xml.xsd catalog
+```
+
+Set the correct environment variable:
+
+`export XML_CATALOG_FILES=/opt/xml/catalog`
+
+If necessary, `set XML_DEBUG_CATALOG=1` to debug the catalog file and the locations of the schemas.
+
+ 
+Do the actual validation:
+
+`xmllint --noout --schema /opt/xml/saml-schema-metadata-2.0.xsd some_metadata_file.xml`
