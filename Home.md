@@ -17,3 +17,5 @@ Installation Instructions an older version of OpenConext can be found at https:/
 The non Ansible based installation is useful when setting up an OpenConext environment for a Proof-of-Concept and for installing OpenConext on a separate (non-local) system.
 
 Installing the non Ansible based OpenConext requires a comprehensive understanding of Linux, Apache, PHP, and Shibboleth, as well as an understanding of how to take advantage of federated technologies.
+
+See Connecting a Service Provider to OpenConext for the associated steps to connect your first SP. Pointers to Advanced Settings are also available.
