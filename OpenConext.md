@@ -11,3 +11,6 @@ OpenConext is an open source collaboration management platform; a service that e
 # Wiki contents
 
 - [[Installation instructions|Installation instructions]]
+- [[OpenConext Roadmap|OpenConext Roadmap]]
+- [[Additional Tools|Additional Tools]]
+- [[Advanced Settings|Advanced Settings]]
