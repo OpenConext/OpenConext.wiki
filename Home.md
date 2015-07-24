@@ -14,3 +14,11 @@ OpenConext is an open source collaboration management platform; a service that e
 - [[OpenConext Roadmap|OpenConext Roadmap]]
 - [[Additional Tools|Additional Tools]]
 - [[Advanced Settings|Advanced Settings]]
+
+# OpenConext Component Documentation
+- [OpenConext Engine](https://github.com/OpenConext/OpenConext-engineblock/wiki)
+- [OpenConext Service Registry](https://github.com/OpenConext/OpenConext-serviceregistry/wiki)
+- [OpenConext Teams](https://github.com/OpenConext/OpenConext-teams/wiki)
+- ~~[OpenConext API](https://github.com/OpenConext/OpenConext-api/wiki)~~
+- [OpenConext Manage](https://github.com/OpenConext/OpenConext-manage/wiki)
+
