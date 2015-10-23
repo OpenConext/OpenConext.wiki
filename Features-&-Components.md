@@ -57,6 +57,8 @@ Features include:
 
 In a standard OpenConext VM instance, engine publishes its metadata at https://engine.demo.openconext.org
 
+More information regarding Engine can be found at the [[wiki of Engine on GitHub|https://github.com/OpenConext/OpenConext-engineblock/wiki]].
+
 ## ServiceRegistry
 ServiceRegistry (SR) is a web-based registry for SAML2 SP and IdP metadata, ARP and ACL information. It is currently also used to register OAuth metadata of entities that work with the OpenConext platform. The product is based on JANUS, developed by [WAYF](http://wayf.dk/), the Danish Federation Operator. Only a few minor configuration extensions were applied to implement JANUS into the ServiceRegistry module of OpenConext. For more information on JANUS, please visit https://github.com/janus-ssp/janus.
 
@@ -78,6 +80,8 @@ Features include:
 _(For additional features, please see the [JANUS site](https://github.com/janus-ssp/janus).)_
 
 In a standard OpenConext VM instance, ServiceRegistry is available at at https://serviceregistry.demo.openconext.org.
+
+More information regarding ServiceRegistry can be found at the [[wiki of ServiceRegistry on GitHub|https://github.com/OpenConext/OpenConext-serviceregistry/wiki]].
 
 ## OpenSocial/VOOT API & API Playground
 
@@ -122,6 +126,8 @@ For testing purposes, the standard location for an API playground is https://api
 
 In a standard OpenConext VM instance, the API is available at at https://api.demo.openconext.org, and the API playground is available at https://api.demo.openconext.org/v1/test.
 
+More information regarding OpenSocial/VOOT API & API can be found at the [[wiki of API on GitHub|https://github.com/OpenConext/OpenConext-api/wiki]].
+
 ## Teams
 Teams is a federated end-user tool for self-service management of group relationships. Teams stores its group information in Internet2's Grouper.
 
@@ -140,6 +146,8 @@ Teams allows an authorized end-user to:
 See SURFnet's SURFteams documentation for an implementation example: https://wiki.surfnetlabs.nl/display/conextsupport/SURFteams
 
 In a standard OpenConext VM instance, Teams is available at at https://teams.demo.openconext.org
+
+More information regarding Teams can be found at the [[wiki of Teams on GitHub|https://github.com/OpenConext/OpenConext-teams/wiki]].
 
 ## Grouper
 Grouper is the back-end service which is used by Teams hooked up to Engine to allow it to provide group relations to e.g. the OpenSocial Group API. Grouper is used as-is and only needs configuration for usage within OpenConext. In an OpenConext instance, the Grouper WebGUI is still available, though via SAML login. For more information on Grouper, please visit http://www.internet2.edu/grouper/
