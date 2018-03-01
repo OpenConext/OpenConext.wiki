@@ -26,4 +26,4 @@ Installing the components is optional at install time. (Though not installing so
 
 Installation Instructions of the OpenConext VM can be found at https://github.com/OpenConext/OpenConext-vm 
 
-See [Connecting a Service Provider](https://www.openconext.org/documentation/connecting-service-provider) to OpenConext for the associated steps to connect your first SP. Pointers to Advanced Settings are also available.
+See [Connecting a Service Provider](https://github.com/OpenConext/OpenConext/wiki/Connecting-a-Service-Provider) to OpenConext for the associated steps to connect your first SP. Pointers to Advanced Settings are also available.
