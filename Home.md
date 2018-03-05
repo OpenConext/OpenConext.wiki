@@ -5,7 +5,7 @@ OpenConext is an open source collaboration management platform; a service that e
   Describes the fundamental use case for OpenConext and provides a short introductory video
 - [[Features & Components|Features & Components]]
   Includes a high level architecture diagram and description of the components that make up the OpenConext platform
-- [Understanding Federations](https://www.openconext.org/introduction-federated-identity-management-and-federation-models)
+- [Understanding Federations](https://openconext.org/about/introduction-to-federated-identity-management-and-federation-models/)
   A high-level technical review of federations and associated standards
 
 # Wiki contents
