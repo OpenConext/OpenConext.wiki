@@ -29,3 +29,4 @@ These things are not currently the case but might be good to add if there's agre
 1. Default branch is named `main`
 1. Decide on security monitoring toolset PHP and implement identically
 1. Decide on security monitoring toolset Java and implement identically
+1. Set LICENSE to Apache-2.0
