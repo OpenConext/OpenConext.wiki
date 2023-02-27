@@ -19,3 +19,13 @@ This checklist applies to all repositories in the OpenConext Github org.
 If a component is obsoleted, the repository will:
 1. Be marked as "archived" in the repository settings
 1. And be transferred to the OpenConext-Attic Github org.
+
+# Discussion items: maybe add when agreed and then update al repos to conform
+
+These things are not currently the case but might be good to add if there's agreement.
+
+1. Disable merge commits
+1. Pick github flow als flow
+1. Default branch is named `main`
+1. Decide on security monitoring toolset PHP and implement identically
+1. Decide on security monitoring toolset Java and implement identically
